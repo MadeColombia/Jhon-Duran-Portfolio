@@ -19,7 +19,7 @@ const Skills: React.FC = () => {
     <div className="max-w-6xl mx-auto py-12 px-6 lg:px-12 animate-in fade-in duration-500">
       <div className="flex items-center gap-4 mb-16">
          <span className="w-12 h-1 bg-emerald-500 rounded-full"></span>
-         <h2 className="text-3xl font-bold text-slate-900">Technical Arsenal</h2>
+         <h2 className="text-3xl font-bold text-slate-900">Skills & Expertise</h2>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
@@ -42,9 +42,6 @@ const Skills: React.FC = () => {
               <Tooltip content={<CustomTooltip />} cursor={false} />
             </RadarChart>
           </ResponsiveContainer>
-          <div className="absolute bottom-6 left-0 w-full text-center">
-             <span className="inline-block px-3 py-1 bg-slate-50 text-slate-400 text-xs rounded-full border border-slate-100">Interactive Radar Chart</span>
-          </div>
         </div>
 
         {/* List Section */}
@@ -66,18 +63,19 @@ const Skills: React.FC = () => {
             ))}
           </div>
 
-          <div className="pt-8 border-t border-slate-100 grid grid-cols-3 gap-6 text-center">
-            <div className="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
-               <div className="text-3xl font-bold text-slate-900">5+</div>
-               <div className="text-xs text-slate-500 uppercase tracking-wider mt-2 font-semibold">Years Exp</div>
+          {/* Stats Grid - Updated to be responsive and better aligned text */}
+          <div className="pt-8 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+            <div className="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow group cursor-default flex flex-col items-center justify-center">
+               <div className="text-3xl font-bold text-slate-900 group-hover:text-emerald-600 transition-colors">2025</div>
+               <div className="text-xs text-slate-500 uppercase tracking-wider mt-2 font-semibold">Graduate</div>
             </div>
-            <div className="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
-               <div className="text-3xl font-bold text-slate-900">20+</div>
-               <div className="text-xs text-slate-500 uppercase tracking-wider mt-2 font-semibold">Projects</div>
+            <div className="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow group cursor-default flex flex-col items-center justify-center">
+               <div className="text-3xl font-bold text-slate-900 group-hover:text-emerald-600 transition-colors">2</div>
+               <div className="text-xs text-slate-500 uppercase tracking-wider mt-2 font-semibold">Degrees</div>
             </div>
-            <div className="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
-               <div className="text-3xl font-bold text-slate-900">100%</div>
-               <div className="text-xs text-slate-500 uppercase tracking-wider mt-2 font-semibold">Quality</div>
+            <div className="p-6 bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow group cursor-default flex flex-col items-center justify-center">
+               <div className="text-xl sm:text-2xl font-bold text-slate-900 group-hover:text-emerald-600 transition-colors whitespace-nowrap">Native / B2</div>
+               <div className="text-xs text-slate-500 uppercase tracking-wider mt-2 font-semibold">Spanish / English</div>
             </div>
           </div>
         </div>

@@ -15,16 +15,25 @@ export interface Experience {
   description: string[];
 }
 
+export interface Education {
+  id: number;
+  degree: string;
+  school: string;
+  period: string;
+  description: string;
+}
+
 export interface Skill {
   name: string;
   level: number; // 0-100
-  category: 'Technical' | 'Soft' | 'Tools';
+  category: 'Technical' | 'Soft' | 'Tools' | 'Languages';
 }
 
 export interface SocialLink {
   platform: string;
   url: string;
   icon: string;
+  label?: string;
 }
 
 export enum ChatSender {

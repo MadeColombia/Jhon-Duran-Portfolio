@@ -1,6 +1,6 @@
 import React from 'react';
 import { ABOUT_ME } from '../constants';
-import { ArrowRight, Database, BarChart2, Brain } from 'lucide-react';
+import { ArrowRight, TrendingUp, PieChart, BookOpen } from 'lucide-react';
 
 const Hero: React.FC = () => {
   const scrollToContact = () => {
@@ -16,15 +16,15 @@ const Hero: React.FC = () => {
   return (
     <div className="max-w-4xl mx-auto py-12 px-6 lg:px-12 animate-in fade-in duration-700">
       
-      <div className="mb-8 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-100 text-emerald-600 text-xs font-bold tracking-wider uppercase border border-slate-200">
+      <div className="mb-8 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold tracking-wider uppercase border border-emerald-100">
         <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-        Available for Hire
+        Seeking Entry Level Roles
       </div>
 
       <h1 className="text-5xl md:text-7xl font-bold text-slate-900 tracking-tight mb-8">
-        Turning Data into <br />
-        <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-500">
-          Decisions.
+        John Duran <br />
+        <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-500 text-4xl md:text-6xl">
+          Aspiring Data Analyst
         </span>
       </h1>
 
@@ -43,31 +43,31 @@ const Hero: React.FC = () => {
           onClick={scrollToContact}
           className="px-8 py-4 bg-white hover:bg-slate-50 text-slate-900 rounded-xl font-semibold border border-slate-200 transition-all hover:scale-105 shadow-sm"
         >
-          Contact Me
+          Hire Me
         </button>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-10 border-t border-slate-200">
          <div className="flex flex-col gap-3 group">
             <div className="w-12 h-12 rounded-xl bg-slate-50 flex items-center justify-center text-emerald-600 mb-2 border border-slate-100 group-hover:bg-emerald-50 transition-colors">
-               <Database size={24} />
+               <TrendingUp size={24} />
             </div>
-            <h3 className="text-slate-900 font-bold text-lg">Data Engineering</h3>
-            <p className="text-sm text-slate-500 leading-relaxed">Building robust ETL pipelines and scalable warehouses.</p>
+            <h3 className="text-slate-900 font-bold text-lg">Economic Analysis</h3>
+            <p className="text-sm text-slate-500 leading-relaxed">Applying theoretical knowledge to real-world market issues.</p>
          </div>
          <div className="flex flex-col gap-3 group">
             <div className="w-12 h-12 rounded-xl bg-slate-50 flex items-center justify-center text-emerald-600 mb-2 border border-slate-100 group-hover:bg-emerald-50 transition-colors">
-               <BarChart2 size={24} />
+               <PieChart size={24} />
             </div>
-            <h3 className="text-slate-900 font-bold text-lg">Visualization</h3>
-            <p className="text-sm text-slate-500 leading-relaxed">Creating intuitive dashboards for complex datasets.</p>
+            <h3 className="text-slate-900 font-bold text-lg">Data Management</h3>
+            <p className="text-sm text-slate-500 leading-relaxed">Eager to process and visualize complex financial and social datasets.</p>
          </div>
          <div className="flex flex-col gap-3 group">
             <div className="w-12 h-12 rounded-xl bg-slate-50 flex items-center justify-center text-emerald-600 mb-2 border border-slate-100 group-hover:bg-emerald-50 transition-colors">
-               <Brain size={24} />
+               <BookOpen size={24} />
             </div>
-            <h3 className="text-slate-900 font-bold text-lg">Predictive Analytics</h3>
-            <p className="text-sm text-slate-500 leading-relaxed">Forecasting trends using advanced statistical models.</p>
+            <h3 className="text-slate-900 font-bold text-lg">Research Ready</h3>
+            <p className="text-sm text-slate-500 leading-relaxed">Strong academic foundation in policy-oriented quantitative research.</p>
          </div>
       </div>
 

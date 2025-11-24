@@ -48,7 +48,7 @@ const Navbar: React.FC = () => {
               JD
             </div>
             <span className="text-xl font-bold text-slate-900 tracking-tight group-hover:text-emerald-600 transition-colors">
-              John G. Duran
+              John Duran
             </span>
           </div>
 
@@ -68,11 +68,11 @@ const Navbar: React.FC = () => {
             <div className="w-px h-6 bg-slate-200 mx-2"></div>
             
             <div className="flex items-center gap-4">
-               <a href="https://github.com" target="_blank" rel="noreferrer" className="text-slate-400 hover:text-slate-900 transition-colors">
-                  <Github size={18} />
-               </a>
-               <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="text-slate-400 hover:text-[#0077b5] transition-colors">
+               <a href="https://www.linkedin.com/in/johngregoryd" target="_blank" rel="noreferrer" className="text-slate-400 hover:text-[#0077b5] transition-colors">
                   <Linkedin size={18} />
+               </a>
+               <a href="mailto:duranjohngregory@gmail.com" className="text-slate-400 hover:text-slate-900 transition-colors">
+                  <Mail size={18} />
                </a>
             </div>
           </nav>
@@ -104,16 +104,10 @@ const Navbar: React.FC = () => {
         ))}
         
         <div className="flex gap-6 mt-8 pt-8 border-t border-slate-100 w-1/2 justify-center">
-          <a href="#" className="p-3 bg-slate-50 rounded-full text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-colors">
-             <Github size={24} />
-          </a>
-          <a href="#" className="p-3 bg-slate-50 rounded-full text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-colors">
+          <a href="https://www.linkedin.com/in/johngregoryd" target="_blank" rel="noreferrer" className="p-3 bg-slate-50 rounded-full text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-colors">
              <Linkedin size={24} />
           </a>
-          <a href="#" className="p-3 bg-slate-50 rounded-full text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-colors">
-             <Twitter size={24} />
-          </a>
-          <a href="#" className="p-3 bg-slate-50 rounded-full text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-colors">
+          <a href="mailto:duranjohngregory@gmail.com" className="p-3 bg-slate-50 rounded-full text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-colors">
              <Mail size={24} />
           </a>
         </div>
